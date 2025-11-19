@@ -1,0 +1,7 @@
+{
+  "name": "Gerador de Histórias Infantis",
+  "description": "Um aplicativo que usa IA para criar histórias infantis envolventes e ilustradas com uma moral, prontas para ler e imprimir.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
